@@ -1,0 +1,11 @@
+.DS_Store
+*.sublime-workspace
+node_modules/
+.venv/
+.pio/
+.pio-core/
+__pycache__/
+wifi.local.json*
+private/
+*.bin
+*.elf
