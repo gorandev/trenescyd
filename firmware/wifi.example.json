@@ -1,0 +1,6 @@
+{
+  "ssid": "nombre de tu red",
+  "password": "tu clave",
+  "servidor": "http://192.168.0.10:8035/trenes",
+  "al_reves": false
+}
